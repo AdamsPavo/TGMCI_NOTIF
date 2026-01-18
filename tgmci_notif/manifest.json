@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Firebase Extension App",
+  "version": "1.0",
+  "description": "Browser extension connected to Firebase",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["storage", "notifications", "alarms"]
+}

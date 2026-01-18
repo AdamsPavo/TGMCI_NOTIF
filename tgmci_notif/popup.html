@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Firebase Extension</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 10px;
+      width: 250px;
+    }
+    input, button {
+      width: 100%;
+      margin-top: 6px;
+      padding: 6px;
+      box-sizing: border-box;
+    }
+  </style>
+</head>
+<body>
+
+  <h3>My Extension</h3>
+
+  <label>Case Number</label>
+  <input type="text" id="caseNumber" placeholder="Enter case number" />
+
+  <label>Doctor Name</label>
+  <input type="text" id="doctorName" placeholder="Enter doctor name" />
+
+  <label>License Expiration Date</label>
+  <input type="date" id="licenseExpiration" />
+
+  <button id="saveBtn">Save to Firebase</button>
+
+  <!-- Firebase SDK -->
+  <script src="firebase-app-compat.js"></script>
+  <script src="firebase-firestore-compat.js"></script>
+
+  <script src="popup.js"></script>
+</body>
+</html>
